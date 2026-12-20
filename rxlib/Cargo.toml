@@ -1,0 +1,12 @@
+# The receiver's library: capture DSP, UTC clock, GPS parser, CW ID, JT modes, identify and the
+# Q65 decode call.  Built for the Pico 2 by ../firmware.
+[package]
+name = "rxlib"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+q65beacon = { path = "../decoder/q65beacon", features = ["alloc"] }
+jtmodes = { path = "../decoder/jtmodes" }
+libm = "0.2"
